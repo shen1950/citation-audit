@@ -1,0 +1,254 @@
+{
+  "schema": "citation-audit-cache/1",
+  "updated_at": "2026-12-18T01:00:02+08:00",
+  "entries": {
+    "crossref:doi:10.5555/ca.2015.alpha": {
+      "fetched_at": "2026-12-18T01:00:02+08:00",
+      "status": 200,
+      "work": {
+        "source": "crossref",
+        "doi": "10.5555/ca.2015.alpha",
+        "title": "Deep learning for citation auditing",
+        "authors": [
+          "Yann LeCun",
+          "Yoshua Bengio"
+        ],
+        "first_author_surname": "LeCun",
+        "year": "2015",
+        "container": "Nature",
+        "volume": "521",
+        "issue": "7553",
+        "pages": "436-444",
+        "type": "journal-article",
+        "updated_by": [],
+        "update_to": [],
+        "relation": {}
+      }
+    },
+    "openalex:doi:10.5555/ca.2015.alpha": {
+      "fetched_at": "2026-12-18T01:00:02+08:00",
+      "status": 200,
+      "is_retracted": false
+    },
+    "crossref:doi:10.5555/ca.2019.beta": {
+      "fetched_at": "2026-12-18T01:00:02+08:00",
+      "status": 200,
+      "work": {
+        "source": "crossref",
+        "doi": "10.5555/ca.2019.beta",
+        "title": "Retrieval augmented generation for knowledge intensive tasks",
+        "authors": [
+          "Patrick Lewis"
+        ],
+        "first_author_surname": "Lewis",
+        "year": "2019",
+        "container": "NeurIPS",
+        "volume": "32",
+        "issue": "",
+        "pages": "1-12",
+        "type": "journal-article",
+        "updated_by": [],
+        "update_to": [],
+        "relation": {}
+      }
+    },
+    "openalex:doi:10.5555/ca.2019.beta": {
+      "fetched_at": "2026-12-18T01:00:02+08:00",
+      "status": 200,
+      "is_retracted": false
+    },
+    "crossref:doi:10.5555/ca.2020.gamma": {
+      "fetched_at": "2026-12-18T01:00:02+08:00",
+      "status": 200,
+      "work": {
+        "source": "crossref",
+        "doi": "10.5555/ca.2020.gamma",
+        "title": "Graph neural networks for molecular property prediction",
+        "authors": [
+          "John Smyth",
+          "Ada Doe"
+        ],
+        "first_author_surname": "Smyth",
+        "year": "2020",
+        "container": "Journal of Chemical Information and Modeling",
+        "volume": "60",
+        "issue": "4",
+        "pages": "1200-1210",
+        "type": "journal-article",
+        "updated_by": [],
+        "update_to": [],
+        "relation": {}
+      }
+    },
+    "openalex:doi:10.5555/ca.2020.gamma": {
+      "fetched_at": "2026-12-18T01:00:02+08:00",
+      "status": 200,
+      "is_retracted": false
+    },
+    "crossref:search:quantum error correction with surface codes fowler 2021 quantum information review": {
+      "fetched_at": "2026-12-18T01:00:02+08:00",
+      "status": 200,
+      "query": "Quantum error correction with surface codes Fowler 2021 Quantum Information Review",
+      "works": [
+        {
+          "source": "crossref",
+          "doi": "10.5555/ca.unrelated.1",
+          "title": "Classical error correction in digital systems",
+          "authors": [
+            "Carl Clarke"
+          ],
+          "first_author_surname": "Clarke",
+          "year": "2012",
+          "container": "IEEE Transactions on Information Theory",
+          "volume": "58",
+          "issue": "3",
+          "pages": "1-10",
+          "type": "journal-article",
+          "updated_by": [],
+          "update_to": [],
+          "relation": {}
+        },
+        {
+          "source": "crossref",
+          "doi": "10.5555/ca.unrelated.2",
+          "title": "Topological phases of matter in optical lattices",
+          "authors": [
+            "Dana Diaz"
+          ],
+          "first_author_surname": "Diaz",
+          "year": "2016",
+          "container": "Physical Review Letters",
+          "volume": "116",
+          "issue": "5",
+          "pages": "050401",
+          "type": "journal-article",
+          "updated_by": [],
+          "update_to": [],
+          "relation": {}
+        },
+        {
+          "source": "crossref",
+          "doi": "10.5555/ca.unrelated.3",
+          "title": "Surface chemistry of metal oxides",
+          "authors": [
+            "Evan Evans"
+          ],
+          "first_author_surname": "Evans",
+          "year": "2018",
+          "container": "Langmuir",
+          "volume": "34",
+          "issue": "2",
+          "pages": "300-310",
+          "type": "journal-article",
+          "updated_by": [],
+          "update_to": [],
+          "relation": {}
+        }
+      ]
+    },
+    "crossref:doi:10.5555/ca.2018.retracted": {
+      "fetched_at": "2026-12-18T01:00:02+08:00",
+      "status": 200,
+      "work": {
+        "source": "crossref",
+        "doi": "10.5555/ca.2018.retracted",
+        "title": "RETRACTED: Clinical efficacy of an unverified therapy",
+        "authors": [
+          "Andrew Wakefield"
+        ],
+        "first_author_surname": "Wakefield",
+        "year": "2018",
+        "container": "The Lancet",
+        "volume": "392",
+        "issue": "10151",
+        "pages": "100-110",
+        "type": "journal-article",
+        "updated_by": [
+          {
+            "type": "retraction",
+            "doi": "10.5555/ca.2019.retraction-notice",
+            "label": "Retraction"
+          }
+        ],
+        "update_to": [],
+        "relation": {}
+      }
+    },
+    "crossref:doi:10.5555/ca.2021.openalex": {
+      "fetched_at": "2026-12-18T01:00:02+08:00",
+      "status": 200,
+      "work": {
+        "source": "crossref",
+        "doi": "10.5555/ca.2021.openalex",
+        "title": "OpenAlex flagged study of interest",
+        "authors": [
+          "Bob Smith"
+        ],
+        "first_author_surname": "Smith",
+        "year": "2021",
+        "container": "Science",
+        "volume": "372",
+        "issue": "6540",
+        "pages": "1-9",
+        "type": "journal-article",
+        "updated_by": [],
+        "update_to": [],
+        "relation": {}
+      }
+    },
+    "openalex:doi:10.5555/ca.2021.openalex": {
+      "fetched_at": "2026-12-18T01:00:02+08:00",
+      "status": 200,
+      "is_retracted": true
+    },
+    "crossref:doi:10.9999/fake-does-not-exist": {
+      "fetched_at": "2026-12-18T01:00:02+08:00",
+      "status": 404,
+      "work": null
+    },
+    "crossref:search:deep learning for citation auditing lecun 2015 nature": {
+      "fetched_at": "2026-12-18T01:00:02+08:00",
+      "status": 200,
+      "query": "Deep learning for citation auditing LeCun 2015 Nature",
+      "works": [
+        {
+          "source": "crossref",
+          "doi": "10.5555/ca.2015.alpha",
+          "title": "Deep learning for citation auditing",
+          "authors": [
+            "Yann LeCun",
+            "Yoshua Bengio"
+          ],
+          "first_author_surname": "LeCun",
+          "year": "2015",
+          "container": "Nature",
+          "volume": "521",
+          "issue": "7553",
+          "pages": "436-444",
+          "type": "journal-article",
+          "updated_by": [],
+          "update_to": [],
+          "relation": {}
+        },
+        {
+          "source": "crossref",
+          "doi": "10.5555/ca.unrelated.1",
+          "title": "Classical error correction in digital systems",
+          "authors": [
+            "Carl Clarke"
+          ],
+          "first_author_surname": "Clarke",
+          "year": "2012",
+          "container": "IEEE Transactions on Information Theory",
+          "volume": "58",
+          "issue": "3",
+          "pages": "1-10",
+          "type": "journal-article",
+          "updated_by": [],
+          "update_to": [],
+          "relation": {}
+        }
+      ]
+    }
+  }
+}

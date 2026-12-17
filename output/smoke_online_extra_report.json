@@ -1,0 +1,303 @@
+{
+  "tool": "citation-audit/verify_refs.py",
+  "version": "1.0.0",
+  "generated_at": "2026-12-18T01:02:05+08:00",
+  "input": "tests/fixtures/smoke_online_extra.bib",
+  "format": "bib",
+  "mode": "online",
+  "cache": "output/smoke_cache.json",
+  "summary": {
+    "total": 2,
+    "VERIFIED": 0,
+    "FIELD_MISMATCH": 1,
+    "NOT_FOUND": 0,
+    "RETRACTED_OR_UPDATED": 1
+  },
+  "results": [
+    {
+      "index": 1,
+      "id": "ref-001",
+      "key": "jumper2021_alphafold_wrongyear",
+      "source_type": "bib",
+      "status": "FIELD_MISMATCH",
+      "match_method": "doi",
+      "matched_doi": "10.1038/s41586-021-03819-2",
+      "matched_work": {
+        "doi": "10.1038/s41586-021-03819-2",
+        "title": "Highly accurate protein structure prediction with AlphaFold",
+        "authors": [
+          "John Jumper",
+          "Richard Evans",
+          "Alexander Pritzel",
+          "Tim Green",
+          "Michael Figurnov",
+          "Olaf Ronneberger",
+          "Kathryn Tunyasuvunakool",
+          "Russ Bates",
+          "Augustin Žídek",
+          "Anna Potapenko",
+          "Alex Bridgland",
+          "Clemens Meyer",
+          "Simon A. A. Kohl",
+          "Andrew J. Ballard",
+          "Andrew Cowie",
+          "Bernardino Romera-Paredes",
+          "Stanislav Nikolov",
+          "Rishub Jain",
+          "Jonas Adler",
+          "Trevor Back",
+          "Stig Petersen",
+          "David Reiman",
+          "Ellen Clancy",
+          "Michal Zielinski",
+          "Martin Steinegger",
+          "Michalina Pacholska",
+          "Tamas Berghammer",
+          "Sebastian Bodenstein",
+          "David Silver",
+          "Oriol Vinyals",
+          "Andrew W. Senior",
+          "Koray Kavukcuoglu",
+          "Pushmeet Kohli",
+          "Demis Hassabis"
+        ],
+        "first_author_surname": "Jumper",
+        "year": "2021",
+        "container": "Nature",
+        "volume": "596",
+        "issue": "7873",
+        "pages": "583-589",
+        "type": "journal-article"
+      },
+      "title_similarity": 1.0,
+      "fields": [
+        {
+          "field": "title",
+          "label": "标题",
+          "status": "match",
+          "reference": "Highly accurate protein structure prediction with AlphaFold",
+          "found": "Highly accurate protein structure prediction with AlphaFold",
+          "similarity": 1.0
+        },
+        {
+          "field": "first_author",
+          "label": "第一作者",
+          "status": "match",
+          "reference": "Jumper",
+          "found": "Jumper"
+        },
+        {
+          "field": "year",
+          "label": "年份",
+          "status": "mismatch",
+          "reference": "2023",
+          "found": "2021",
+          "note": "差值 2 年（容差 ±1 年）"
+        },
+        {
+          "field": "container",
+          "label": "期刊/会议",
+          "status": "match",
+          "reference": "Nature",
+          "found": "Nature",
+          "similarity": 1.0
+        },
+        {
+          "field": "volume",
+          "label": "卷",
+          "status": "match",
+          "reference": "596",
+          "found": "596"
+        },
+        {
+          "field": "issue",
+          "label": "期",
+          "status": "match",
+          "reference": "7873",
+          "found": "7873"
+        },
+        {
+          "field": "pages",
+          "label": "页码",
+          "status": "match",
+          "reference": "583-589",
+          "found": "583-589"
+        }
+      ],
+      "mismatched_fields": [
+        "year"
+      ],
+      "mismatched_labels": [
+        "年份"
+      ],
+      "mismatch_details": [
+        {
+          "field": "year",
+          "label": "年份",
+          "reference": "2023",
+          "found": "2021",
+          "suggestion": "年份：原文「2023」，Crossref 为「2021」（容差 ±1 年）；请核对是否笔误或 online/print 年份差异。"
+        }
+      ],
+      "retraction": {
+        "flagged": false,
+        "signals": [],
+        "openalex_checked": true,
+        "openalex_is_retracted": false
+      },
+      "basis": "Crossref DOI 命中 10.1038/s41586-021-03819-2；标题相似度 1.00（阈值 0.86）；不一致字段：年份；一致字段：标题、第一作者、期刊/会议、卷、期、页码",
+      "suggestions": [
+        "年份：原文「2023」，Crossref 为「2021」（容差 ±1 年）；请核对是否笔误或 online/print 年份差异。"
+      ],
+      "search_candidates": [],
+      "reference": {
+        "id": "ref-001",
+        "key": "jumper2021_alphafold_wrongyear",
+        "source_type": "bib",
+        "entry_type": "article",
+        "raw": "jumper2021_alphafold_wrongyear, title = {Highly accurate protein structure prediction with {AlphaFold}}, author = {Jumper, John and Evans, Richard}, journal = {Nature}, year = {2023}, volume = {596}, number = {7873}, pages = {583--589}, doi = {10.1038/s41586-021-03819-2}",
+        "title": "Highly accurate protein structure prediction with AlphaFold",
+        "authors": [
+          "Jumper, John",
+          "Evans, Richard"
+        ],
+        "first_author_surname": "Jumper",
+        "year": "2023",
+        "container": "Nature",
+        "volume": "596",
+        "issue": "7873",
+        "pages": "583-589",
+        "doi": "10.1038/s41586-021-03819-2",
+        "parse_notes": []
+      }
+    },
+    {
+      "index": 2,
+      "id": "ref-002",
+      "key": "wakefield1998retracted",
+      "source_type": "bib",
+      "status": "RETRACTED_OR_UPDATED",
+      "match_method": "doi",
+      "matched_doi": "10.1016/s0140-6736(97)11096-0",
+      "matched_work": {
+        "doi": "10.1016/s0140-6736(97)11096-0",
+        "title": "RETRACTED: Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children",
+        "authors": [
+          "AJ Wakefield",
+          "SH Murch",
+          "A Anthony",
+          "J Linnell",
+          "DM Casson",
+          "M Malik",
+          "M Berelowitz",
+          "AP Dhillon",
+          "MA Thomson",
+          "P Harvey",
+          "A Valentine",
+          "SE Davies",
+          "JA Walker-Smith"
+        ],
+        "first_author_surname": "Wakefield",
+        "year": "1998",
+        "container": "The Lancet",
+        "volume": "351",
+        "issue": "9103",
+        "pages": "637-641",
+        "type": "journal-article"
+      },
+      "title_similarity": 1.0,
+      "fields": [
+        {
+          "field": "title",
+          "label": "标题",
+          "status": "match",
+          "reference": "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children",
+          "found": "RETRACTED: Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children",
+          "similarity": 1.0
+        },
+        {
+          "field": "first_author",
+          "label": "第一作者",
+          "status": "match",
+          "reference": "Wakefield",
+          "found": "Wakefield"
+        },
+        {
+          "field": "year",
+          "label": "年份",
+          "status": "match",
+          "reference": "1998",
+          "found": "1998",
+          "note": "差值 0 年（容差 ±1 年）"
+        },
+        {
+          "field": "container",
+          "label": "期刊/会议",
+          "status": "match",
+          "reference": "The Lancet",
+          "found": "The Lancet",
+          "similarity": 1.0
+        },
+        {
+          "field": "volume",
+          "label": "卷",
+          "status": "match",
+          "reference": "351",
+          "found": "351"
+        },
+        {
+          "field": "issue",
+          "label": "期",
+          "status": "match",
+          "reference": "9103",
+          "found": "9103"
+        },
+        {
+          "field": "pages",
+          "label": "页码",
+          "status": "match",
+          "reference": "637-641",
+          "found": "637-641"
+        }
+      ],
+      "mismatched_fields": [],
+      "mismatched_labels": [],
+      "mismatch_details": [],
+      "retraction": {
+        "flagged": true,
+        "signals": [
+          "Crossref 标题带撤稿/关注声明前缀",
+          "Crossref updated-by: correction → 10.1016/s0140-6736(04)15715-2",
+          "Crossref updated-by: retraction → 10.1016/s0140-6736(10)60175-4"
+        ],
+        "openalex_checked": false,
+        "openalex_is_retracted": null
+      },
+      "basis": "Crossref DOI 命中 10.1016/s0140-6736(97)11096-0；标题相似度 1.00（阈值 0.86）；一致字段：标题、第一作者、年份、期刊/会议、卷、期、页码；撤稿/更新信号：Crossref 标题带撤稿/关注声明前缀；Crossref updated-by: correction → 10.1016/s0140-6736(04)15715-2；Crossref updated-by: retraction → 10.1016/s0140-6736(10)60175-4",
+      "suggestions": [
+        "检测到撤稿或更新记录（Crossref 标题带撤稿/关注声明前缀；Crossref updated-by: correction → 10.1016/s0140-6736(04)15715-2；Crossref updated-by: retraction → 10.1016/s0140-6736(10)60175-4）：请核实该文献是否仍适合引用，并考虑引用撤稿声明、更正版或替换为可靠文献。"
+      ],
+      "search_candidates": [],
+      "reference": {
+        "id": "ref-002",
+        "key": "wakefield1998retracted",
+        "source_type": "bib",
+        "entry_type": "article",
+        "raw": "wakefield1998retracted, title = {Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children}, author = {Wakefield, Andrew J. and Murch, Simon H.}, journal = {The Lancet}, year = {1998}, volume = {351}, number = {9103}, pages = {637--641}, doi = {10.1016/S0140-6736(97)11096-0}",
+        "title": "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children",
+        "authors": [
+          "Wakefield, Andrew J.",
+          "Murch, Simon H."
+        ],
+        "first_author_surname": "Wakefield",
+        "year": "1998",
+        "container": "The Lancet",
+        "volume": "351",
+        "issue": "9103",
+        "pages": "637-641",
+        "doi": "10.1016/s0140-6736(97)11096-0",
+        "parse_notes": []
+      }
+    }
+  ]
+}

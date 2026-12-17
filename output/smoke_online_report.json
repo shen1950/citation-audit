@@ -1,0 +1,206 @@
+{
+  "tool": "citation-audit/verify_refs.py",
+  "version": "1.0.0",
+  "generated_at": "2026-12-18T01:01:59+08:00",
+  "input": "tests/fixtures/smoke_online.bib",
+  "format": "bib",
+  "mode": "online",
+  "cache": "output/smoke_cache.json",
+  "summary": {
+    "total": 2,
+    "VERIFIED": 1,
+    "FIELD_MISMATCH": 0,
+    "NOT_FOUND": 1,
+    "RETRACTED_OR_UPDATED": 0
+  },
+  "results": [
+    {
+      "index": 1,
+      "id": "ref-001",
+      "key": "jumper2021_alphafold",
+      "source_type": "bib",
+      "status": "VERIFIED",
+      "match_method": "doi",
+      "matched_doi": "10.1038/s41586-021-03819-2",
+      "matched_work": {
+        "doi": "10.1038/s41586-021-03819-2",
+        "title": "Highly accurate protein structure prediction with AlphaFold",
+        "authors": [
+          "John Jumper",
+          "Richard Evans",
+          "Alexander Pritzel",
+          "Tim Green",
+          "Michael Figurnov",
+          "Olaf Ronneberger",
+          "Kathryn Tunyasuvunakool",
+          "Russ Bates",
+          "Augustin Žídek",
+          "Anna Potapenko",
+          "Alex Bridgland",
+          "Clemens Meyer",
+          "Simon A. A. Kohl",
+          "Andrew J. Ballard",
+          "Andrew Cowie",
+          "Bernardino Romera-Paredes",
+          "Stanislav Nikolov",
+          "Rishub Jain",
+          "Jonas Adler",
+          "Trevor Back",
+          "Stig Petersen",
+          "David Reiman",
+          "Ellen Clancy",
+          "Michal Zielinski",
+          "Martin Steinegger",
+          "Michalina Pacholska",
+          "Tamas Berghammer",
+          "Sebastian Bodenstein",
+          "David Silver",
+          "Oriol Vinyals",
+          "Andrew W. Senior",
+          "Koray Kavukcuoglu",
+          "Pushmeet Kohli",
+          "Demis Hassabis"
+        ],
+        "first_author_surname": "Jumper",
+        "year": "2021",
+        "container": "Nature",
+        "volume": "596",
+        "issue": "7873",
+        "pages": "583-589",
+        "type": "journal-article"
+      },
+      "title_similarity": 1.0,
+      "fields": [
+        {
+          "field": "title",
+          "label": "标题",
+          "status": "match",
+          "reference": "Highly accurate protein structure prediction with AlphaFold",
+          "found": "Highly accurate protein structure prediction with AlphaFold",
+          "similarity": 1.0
+        },
+        {
+          "field": "first_author",
+          "label": "第一作者",
+          "status": "match",
+          "reference": "Jumper",
+          "found": "Jumper"
+        },
+        {
+          "field": "year",
+          "label": "年份",
+          "status": "match",
+          "reference": "2021",
+          "found": "2021",
+          "note": "差值 0 年（容差 ±1 年）"
+        },
+        {
+          "field": "container",
+          "label": "期刊/会议",
+          "status": "match",
+          "reference": "Nature",
+          "found": "Nature",
+          "similarity": 1.0
+        },
+        {
+          "field": "volume",
+          "label": "卷",
+          "status": "match",
+          "reference": "596",
+          "found": "596"
+        },
+        {
+          "field": "issue",
+          "label": "期",
+          "status": "match",
+          "reference": "7873",
+          "found": "7873"
+        },
+        {
+          "field": "pages",
+          "label": "页码",
+          "status": "match",
+          "reference": "583-589",
+          "found": "583-589"
+        }
+      ],
+      "mismatched_fields": [],
+      "mismatched_labels": [],
+      "mismatch_details": [],
+      "retraction": {
+        "flagged": false,
+        "signals": [],
+        "openalex_checked": true,
+        "openalex_is_retracted": false
+      },
+      "basis": "Crossref DOI 命中 10.1038/s41586-021-03819-2；标题相似度 1.00（阈值 0.86）；一致字段：标题、第一作者、年份、期刊/会议、卷、期、页码",
+      "suggestions": [],
+      "search_candidates": [],
+      "reference": {
+        "id": "ref-001",
+        "key": "jumper2021_alphafold",
+        "source_type": "bib",
+        "entry_type": "article",
+        "raw": "jumper2021_alphafold, title = {Highly accurate protein structure prediction with {AlphaFold}}, author = {Jumper, John and Evans, Richard}, journal = {Nature}, year = {2021}, volume = {596}, number = {7873}, pages = {583--589}, doi = {10.1038/s41586-021-03819-2}",
+        "title": "Highly accurate protein structure prediction with AlphaFold",
+        "authors": [
+          "Jumper, John",
+          "Evans, Richard"
+        ],
+        "first_author_surname": "Jumper",
+        "year": "2021",
+        "container": "Nature",
+        "volume": "596",
+        "issue": "7873",
+        "pages": "583-589",
+        "doi": "10.1038/s41586-021-03819-2",
+        "parse_notes": []
+      }
+    },
+    {
+      "index": 2,
+      "id": "ref-002",
+      "key": "fake2024_nonexistent",
+      "source_type": "bib",
+      "status": "NOT_FOUND",
+      "match_method": "doi",
+      "matched_doi": null,
+      "matched_work": null,
+      "title_similarity": null,
+      "fields": [],
+      "mismatched_fields": [],
+      "mismatched_labels": [],
+      "mismatch_details": [],
+      "retraction": {
+        "flagged": false,
+        "signals": [],
+        "openalex_checked": false,
+        "openalex_is_retracted": null
+      },
+      "basis": "Crossref /works/10.9999/fake-does-not-exist 返回 404，DOI 未注册或不可解析",
+      "suggestions": [
+        "Crossref 未收录该 DOI：请核对 DOI 是否抄写有误；若条目来自 AI 生成或二手转载，请回溯原文核实该文献是否存在。"
+      ],
+      "search_candidates": [],
+      "reference": {
+        "id": "ref-002",
+        "key": "fake2024_nonexistent",
+        "source_type": "bib",
+        "entry_type": "article",
+        "raw": "fake2024_nonexistent, title = {A fabricated reference that does not exist}, author = {Nobody, A.}, journal = {Journal of Nonexistent Results}, year = {2024}, doi = {10.9999/fake-does-not-exist}",
+        "title": "A fabricated reference that does not exist",
+        "authors": [
+          "Nobody, A."
+        ],
+        "first_author_surname": "Nobody",
+        "year": "2024",
+        "container": "Journal of Nonexistent Results",
+        "volume": "",
+        "issue": "",
+        "pages": "",
+        "doi": "10.9999/fake-does-not-exist",
+        "parse_notes": []
+      }
+    }
+  ]
+}
