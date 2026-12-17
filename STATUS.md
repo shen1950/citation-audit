@@ -63,7 +63,7 @@
 - 文本列表解析（`.md`/`.txt`/`.tex`）是启发式，复杂格式可能只解析出部分字段，报告用"未比对字段"明示；需要更高准确度用 `.bib` 或补 DOI。
 - 真实联网冒烟未单独验证"无 DOI 真实文献检索命中"路径（离线假 Crossref 测试已覆盖该分支）。
 - `.wsproject` 必须保留 `SKILL.md` 在 `keep_in_root`，否则 wsweep 会把玻尔 skill 入口当根目录散落文件。
-- 本次使用工作区 `wsweep` 收尾；`_scratch/2026-12-18/build_fixture_cache.py` 为生成离线缓存夹具的一次性脚本，已由 sweep 归档、不入库。
+- 本次使用工作区 `wsweep` 收尾；`_scratch/2026-12-18/build_fixture_cache.py` 是生成离线缓存夹具的一次性脚本，保留在 `_scratch/`（不入库，wsweep 列为待判定），任务结束可删；产出的离线缓存夹具已固化在 `tests/fixtures/cache_offline.json`。
 
 ## 下一步
 
